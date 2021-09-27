@@ -1,3 +1,3 @@
-Welcome to the Content-Security-Policy-Nginx-Header wiki!
-
-(Only write add_header Access-Control-Allow-Origin if specifically allowing certain websites or using * in extreme cases.)
+Tips for adding security headers for Nginx. Only write add_header Access-Control-Allow-Origin if specifically allowing certain websites or using * in extreme cases. Add a colon after the policy name if there is one setting. For X-Content-Type-Options nosniff; make sure CSS stylesheet link is type="text/css" .
+add_header X-Content-Type-Options nosniff;
+add_header Content-Security-Policy: "default-src 'self'; frame-ancestors 'self'; form-action 'self';";
